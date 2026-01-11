@@ -1,0 +1,30 @@
+{
+	"dependencies": [],
+	"description": "Lists every loaded mod on the title screen.",
+	"extra": {
+		"godot": {
+			"authors": [
+				"BurgerMinus"
+			],
+			"compatible_game_version": [
+				"1.0.4"
+			],
+			"compatible_mod_loader_version": [
+				"7.0.1"
+			],
+			"config_schema": {
+
+			},
+			"description_rich": "",
+			"image": null,
+			"incompatibilities": [],
+			"load_before": [],
+			"optional_dependencies": [],
+			"tags": []
+		}
+	},
+	"name": "ModList",
+	"namespace": "BurgerMinus",
+	"version_number": "1.0.0",
+	"website_url": ""
+}
